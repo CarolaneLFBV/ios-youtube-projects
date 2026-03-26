@@ -1,0 +1,52 @@
+name: MapArt
+options:
+  bundleIdPrefix: com.carolane.mapart
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    DEVELOPMENT_TEAM: "6DJTCJY48F"
+    GENERATE_INFOPLIST_FILE: NO
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 1.0.0
+    INFOPLIST_KEY_CFBundleDisplayName: MapArt
+    SWIFT_STRICT_CONCURRENCY: complete
+
+targets:
+  MapArt:
+    type: application
+    platform: iOS
+    sources:
+      - path: MapArt
+    info:
+      path: MapArt/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+        NSPhotoLibraryAddUsageDescription: "MapArt a besoin d'accéder à vos photos pour sauvegarder vos posters."
+        NSCameraUsageDescription: "MapArt utilise l'appareil photo pour prendre des photos de vos souvenirs."
+    entitlements:
+      path: MapArt/MapArt.entitlements
+      properties:
+        com.apple.developer.applesignin:
+          - Default
+    settings:
+      base:
+        CODE_SIGN_ENTITLEMENTS: MapArt/MapArt.entitlements
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait"
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "MapArt a besoin d'accéder à vos photos pour sauvegarder vos posters."
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor

@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+DerivedData/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# CocoaPods
+Pods/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.p12
+*.key
+
+# Claude / AI tooling
+CLAUDE.md
+.claude/
+.cursorrules
+.cursor/
+copilot-instructions.md
