@@ -1,5 +1,7 @@
 # Gratitude Clone iOS
 
+> [Voir la vidéo YouTube](https://www.youtube.com/watch?v=-OrxQ4n4gGY&t)
+
 Application de journaling iOS inspirée de Stoic, développée avec SwiftUI et SwiftData.
 
 ## Fonctionnalités
@@ -30,7 +32,7 @@ Application de journaling iOS inspirée de Stoic, développée avec SwiftUI et S
 
 1. Cloner le repo
 ```bash
-git clone git@github.com:CarolaneLFBV/gratitude-clone-ios.git
+git clone git@github.com:CarolaneLFBV/ios-youtube-projects.git
 ```
 
 2. Ouvrir `GratitudeClone.xcodeproj` dans Xcode

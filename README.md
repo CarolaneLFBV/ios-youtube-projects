@@ -4,8 +4,8 @@ Projets iOS issus de mes vidéos YouTube. Chaque dossier correspond a un projet 
 
 ## Projets
 
-| Dossier | Description |
-|---------|-------------|
-| `gratitude-clone` | Gratitude Clone |
-| `map-art` | Map Art |
-| `nutri-scan` | Nutri Scan |
+| Dossier | Description | Video |
+|---------|-------------|-------|
+| `gratitude-clone` | Clone de l'app Stoic - journaling avec SwiftUI & SwiftData | [YouTube](https://www.youtube.com/watch?v=-OrxQ4n4gGY&t) |
+| `map-art` | Souvenirs de voyage geolocalises avec posters artistiques | [YouTube](https://www.youtube.com/watch?v=mvz1LvW5UUg) |
+| `nutri-scan` | Suivi nutritionnel avec scan de codes-barres (OpenFoodFacts) | *A venir* |
