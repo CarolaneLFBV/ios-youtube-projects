@@ -1,0 +1,10 @@
+# Projets Xcode generes par xcodegen
+PerfDemo.xcodeproj/
+
+# Artefacts de build
+build/
+build-debug/
+DerivedData/
+xcuserdata/
+
+.DS_Store
